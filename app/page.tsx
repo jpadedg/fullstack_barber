@@ -1,10 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { Button } from "./_ui/button";
 
 const Home = () => {
-  const [] = useState();
-  return <h1 className="text-red-600">Teste</h1>
+  return <Button>Teste</Button>
 }
 
 
