@@ -3,7 +3,7 @@
 import { Button } from "./_ui/button";
 
 const Home = () => {
-  return <Button>Teste</Button>
+  return <Button variant="outline">Teste</Button>
 }
 
 
